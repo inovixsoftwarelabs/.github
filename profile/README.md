@@ -6,8 +6,8 @@
 
 <p>
   <a href="https://www.inovixsoft.com/"><img src="https://img.shields.io/badge/Website-inovixsoft.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.inovixsoft.com/products/nebula"><img src="https://img.shields.io/badge/Platform-Nebula%E2%84%A2-0F766E?style=for-the-badge" alt="Nebula Platform" /></a>
-  <a href="https://www.inovixsoft.com/tools"><img src="https://img.shields.io/badge/Explore-Planning%20Tools-1F2937?style=for-the-badge" alt="Planning Tools" /></a>
+  <a href="https://www.inovixsoft.com/#/nebula"><img src="https://img.shields.io/badge/Platform-Nebula%E2%84%A2-0F766E?style=for-the-badge" alt="Nebula Platform" /></a>
+  <a href="https://www.inovixsoft.com/#/directory"><img src="https://img.shields.io/badge/Explore-Capabilities-1F2937?style=for-the-badge" alt="Explore Capabilities" /></a>
   <a href="https://www.linkedin.com/company/inovix-software-labs"><img src="https://img.shields.io/badge/LinkedIn-Inovix%20Software%20Labs-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:contact@inovixsoft.com"><img src="https://img.shields.io/badge/Email-contact%40inovixsoft.com-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -39,39 +39,49 @@ Inovix Software Labs is a technology company focused on building intelligent, se
 
 ---
 
-## Six Engineering Practices
+## Featured Open Source: VAJRA
 
-| Practice | Focus Areas |
-| :--- | :--- |
-| **AI & Intelligent Automation** | Generative AI, conversational AI, multi-agent orchestration, and human-reviewed workflow automation |
-| **Data Engineering & Decision Intelligence** | Unified data platforms, analytics, predictive forecasting, and data governance |
-| **Software Product & Enterprise Engineering** | Product architecture, APIs, application modernization, and enterprise integration |
-| **Cloud & Digital Transformation** | Cloud architecture, workload migration, DevOps, and reliable managed operations |
-| **Cybersecurity, Risk & Compliance** | Identity governance, application security, continuous monitoring, and GRC |
-| **Connected Systems & Industrial Intelligence** | IoT telemetry, edge connectivity, equipment monitoring, and operational intelligence |
+<div align="center">
+  <a href="https://github.com/inovixsoftwarelabs/vajra">
+    <img src="./assets/products/vajra-assets/vajra-banner.png" alt="VAJRA by Inovix Software Labs: Self-hosted AI agent harness and OpenAI / Anthropic compatible gateway" width="100%" />
+  </a>
+</div>
 
-### Solutions Portfolio
+<br />
 
-- AI & Intelligent Automation
-- Data Engineering, AI & Decision Intelligence
-- Product Engineering
-- Cloud & Digital Transformation
-- Cybersecurity
-- Governance, Risk & Compliance (GRC)
-- Enterprise Applications
-- Hardware-Software Integration
-- Managed Technology Services
+**[VAJRA](https://github.com/inovixsoftwarelabs/vajra)** is our self-hosted AI agent harness with built-in API routing, multi-key failover, and full PC control.
+
+<table>
+  <tr>
+    <td width="45%" valign="middle">
+      <img src="./assets/products/vajra-assets/features.png" alt="VAJRA Features: Autonomous Agents, Multi-Model Failover, API Gateway, Browser and Desktop Automation, MCP and Voice, Persistent Memory" width="100%" />
+    </td>
+    <td width="55%" valign="middle">
+      <ul>
+        <li><strong>Autonomous Agents:</strong> Self-orchestrating workflows</li>
+        <li><strong>Multi-Model Failover:</strong> Zero-downtime redundancy</li>
+        <li><strong>API Gateway:</strong> Unified OpenAI and Anthropic compatible routing</li>
+        <li><strong>Browser &amp; Desktop Automation:</strong> Full-OS task execution</li>
+        <li><strong>MCP &amp; Voice:</strong> Context-aware audio and protocol integration</li>
+        <li><strong>Persistent Memory:</strong> Long-term state preservation</li>
+      </ul>
+      <p><a href="https://github.com/inovixsoftwarelabs/vajra">Explore VAJRA on GitHub</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Flagship Product: Nebula™ Platform
 
-**[Nebula™](https://www.inovixsoft.com/products/nebula)** is our unified Physical Security and Identity Intelligence platform connecting people, places, access, and security operations.
+**[Nebula™](https://www.inovixsoft.com/#/nebula)** is our unified Physical Security and Identity Intelligence platform connecting people, places, access, and security operations.
 
 *Every Identity. Every Access Point. Every Incident.*
 
 <div align="center">
-  <img src="./assets/nebula-platform.png" alt="Nebula Unified Physical Security and Identity Intelligence Platform" width="100%" />
+  <a href="https://www.inovixsoft.com/#/nebula">
+    <img src="./assets/nebula-platform.png" alt="Nebula Unified Physical Security and Identity Intelligence Platform" width="100%" />
+  </a>
 </div>
 
 ### Modules
@@ -101,6 +111,129 @@ Nebula™ integrates with existing operating environments (subject to system ver
 
 ---
 
+## Featured Products & Platform Suite
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/03%20Application%20Suite.png" alt="Application Suite: All your business apps from one dashboard" width="100%" />
+      <br />
+      <strong>Application Suite</strong><br />
+      <sub>All your business apps from one dashboard, including Design System, Document Manager, Meet, Meet Lite, Meet Superlite, and ATS.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/04%20Design%20System.png" alt="Design System: 485+ components and 20 light and dark themes" width="100%" />
+      <br />
+      <strong>Design System</strong><br />
+      <sub>485+ accessible components, 20 light and dark themes, and AA/AAA verified contrast.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/02%20AI%20Chatbot.png" alt="Inovix Assistant: A website chatbot that captures enquiries" width="100%" />
+      <br />
+      <strong>Inovix Assistant</strong><br />
+      <sub>A website chatbot that guides visitors and captures qualified enquiries.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/09%20ATS.png" alt="Inovix ATS: Hiring made clear for companies and job seekers" width="100%" />
+      <br />
+      <strong>Inovix ATS</strong><br />
+      <sub>Hiring made clear for companies and job seekers, from first click to offer.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/06%20Meet%20Lite.png" alt="Inovix Meet Lite: Join a video meeting with a simple code" width="100%" />
+      <br />
+      <strong>Inovix Meet Lite</strong><br />
+      <sub>Join a video meeting with a simple code, complete with live captions and reactions.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/08%20Meet%20Superlite.png" alt="Inovix Meet Superlite: The simplest way to meet" width="100%" />
+      <br />
+      <strong>Inovix Meet Superlite</strong><br />
+      <sub>The simplest way to meet: share a direct peer-to-peer link and connect instantly.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/10%20Inovix%20Ideas.png" alt="Inovix Ideas: A knowledge base for your team documents" width="100%" />
+      <br />
+      <strong>Inovix Ideas</strong><br />
+      <sub>Live filesystem knowledge base that turns Markdown folders into a searchable team portal.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/11%20Access%20Management.png" alt="Roles and Access: Manage roles, designations and applications" width="100%" />
+      <br />
+      <strong>Roles &amp; Access</strong><br />
+      <sub>Centralized management for roles, designations, employees, and application permissions.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/07%20Meet%20Host%20Controls.png" alt="Host Controls: Mute, lock, breakout rooms and permissions" width="100%" />
+      <br />
+      <strong>Host Controls</strong><br />
+      <sub>Granular meeting controls: mute everyone, breakout rooms, lock meeting, manual admit, screen share, recording, and whiteboard.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/products/01%20Company%20Website.png" alt="Corporate Websites: Fast, modern, multilingual business websites" width="100%" />
+      <br />
+      <strong>Corporate Websites</strong><br />
+      <sub>Fast, modern, multilingual business websites engineered for clarity and performance.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Branding, Rebranding & Customization
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/services/T0%20Branding%20Service%20Overview.png" alt="Branding, Rebranding and Customization Overview" width="100%" />
+      <br />
+      <strong>Branding, Rebranding &amp; Customization</strong><br />
+      <sub>Consistent identity, refreshed look, and tailored themes, modes, and layouts.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/services/05%20Branding%20and%20Theming.png" alt="Branding and Theming: One product, styled to match each customer" width="100%" />
+      <br />
+      <strong>Branding &amp; Theming</strong><br />
+      <sub>One product styled to match each customer, across light, dark, and custom themes.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Six Engineering Practices
+
+| Practice | Focus Areas |
+| :--- | :--- |
+| **AI & Intelligent Automation** | Generative AI, conversational AI, multi-agent orchestration, and human-reviewed workflow automation |
+| **Data Engineering & Decision Intelligence** | Unified data platforms, analytics, predictive forecasting, and data governance |
+| **Software Product & Enterprise Engineering** | Product architecture, APIs, application modernization, and enterprise integration |
+| **Cloud & Digital Transformation** | Cloud architecture, workload migration, DevOps, and reliable managed operations |
+| **Cybersecurity, Risk & Compliance** | Identity governance, application security, continuous monitoring, and GRC |
+| **Connected Systems & Industrial Intelligence** | IoT telemetry, edge connectivity, equipment monitoring, and operational intelligence |
+
+### Solutions Portfolio
+
+- AI & Intelligent Automation
+- Data Engineering, AI & Decision Intelligence
+- Product Engineering
+- Cloud & Digital Transformation
+- Cybersecurity
+- Governance, Risk & Compliance (GRC)
+- Enterprise Applications
+- Hardware-Software Integration
+- Managed Technology Services
+
+---
+
 ## Industries We Serve
 
 - Semiconductors & Electronics
@@ -111,16 +244,6 @@ Nebula™ integrates with existing operating environments (subject to system ver
 - Retail
 - Government & Public Sector
 - Real Estate & Infrastructure
-
----
-
-## Resources & Planning Tools
-
-Explore architecture starting points, guides, and technical perspectives on our website:
-
-- **[Solution Planning Tools](https://www.inovixsoft.com/tools):** ROI scenario, Nebula configurator, AI readiness, security maturity, architecture builder, and industry use cases
-- **Engineering Perspectives:** Case Studies, Blog & Insights, Whitepapers, Events, Webinars, and Knowledge Base
-- **Recent Topics:** *Engineering governed AI* and *Why enterprise data mapping matters*
 
 ---
 
@@ -172,8 +295,8 @@ Sydney NSW 2000, Australia
   <a href="https://www.inovixsoft.com/">Website</a> ·
   <a href="https://www.inovixsoft.com/company/about">About Inovix</a> ·
   <a href="https://www.inovixsoft.com/company">Company</a> ·
-  <a href="https://www.inovixsoft.com/products/nebula">Nebula™</a> ·
-  <a href="https://www.inovixsoft.com/tools">Planning Tools</a> ·
+  <a href="https://www.inovixsoft.com/#/nebula">Nebula™</a> ·
+  <a href="https://www.inovixsoft.com/#/directory">Capabilities</a> ·
   <a href="mailto:contact@inovixsoft.com">contact@inovixsoft.com</a>
 </p>
 
