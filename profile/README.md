@@ -1,15 +1,20 @@
 <div align="center">
 
-# Inovix Software Labs
+<img src="./assets/banner.png" alt="Inovix Software Labs: Engineering Intelligence. Securing the Future." width="100%" />
 
-**Engineering Intelligence. Securing the Future.**
+<br /><br />
 
-Global technology partner building intelligent, secure, and scalable digital products and enterprise solutions across AI, data, software, cloud, cybersecurity, and connected systems for enterprises, Global Capability Centers (GCCs), and high-growth businesses.
+<p>
+  <a href="https://www.inovixsoft.com/"><img src="https://img.shields.io/badge/Website-inovixsoft.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.inovixsoft.com/products/nebula"><img src="https://img.shields.io/badge/Platform-Nebula%E2%84%A2-0F766E?style=for-the-badge" alt="Nebula Platform" /></a>
+  <a href="https://www.inovixsoft.com/tools"><img src="https://img.shields.io/badge/Explore-Planning%20Tools-1F2937?style=for-the-badge" alt="Planning Tools" /></a>
+  <a href="https://www.linkedin.com/company/inovix-software-labs"><img src="https://img.shields.io/badge/LinkedIn-Inovix%20Software%20Labs-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:contact@inovixsoft.com"><img src="https://img.shields.io/badge/Email-contact%40inovixsoft.com-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-[[https://img.shields.io/badge/Website-inovixsoft.com-0A66C2?style=for-the-badge]](https://www.inovixsoft.com/)
-[[https://img.shields.io/badge/Platform-Nebula%E2%84%A2-1F2937?style=for-the-badge]](https://www.inovixsoft.com/products/nebula)
-[[https://img.shields.io/badge/Explore-Planning%20Tools-374151?style=for-the-badge]](https://www.inovixsoft.com/tools)
-[[https://img.shields.io/badge/Email-contact%40inovixsoft.com-0F766E?style=for-the-badge]](mailto:contact@inovixsoft.com)
+<p>
+  <strong>Global technology partner</strong> building intelligent, secure, and scalable digital products and enterprise solutions across AI, data, software, cloud, cybersecurity, and connected systems for enterprises, Global Capability Centers (GCCs), and high-growth businesses.
+</p>
 
 </div>
 
@@ -64,6 +69,10 @@ Inovix Software Labs is a technology company focused on building intelligent, se
 **[Nebula™](https://www.inovixsoft.com/products/nebula)** is our unified Physical Security and Identity Intelligence platform connecting people, places, access, and security operations.
 
 *Every Identity. Every Access Point. Every Incident.*
+
+<div align="center">
+  <img src="./assets/nebula-platform.png" alt="Nebula Unified Physical Security and Identity Intelligence Platform" width="100%" />
+</div>
 
 ### Modules
 
@@ -156,8 +165,15 @@ Sydney NSW 2000, Australia
 
 **Let's build a safer, smarter, and more connected future.**
 
-[Website](https://www.inovixsoft.com/) · [About Inovix](https://www.inovixsoft.com/company/about) · [Company](https://www.inovixsoft.com/company) · [Nebula™](https://www.inovixsoft.com/products/nebula) · [Planning Tools](https://www.inovixsoft.com/tools) · [contact@inovixsoft.com](mailto:contact@inovixsoft.com)
+<p>
+  <a href="https://www.inovixsoft.com/">Website</a> ·
+  <a href="https://www.inovixsoft.com/company/about">About Inovix</a> ·
+  <a href="https://www.inovixsoft.com/company">Company</a> ·
+  <a href="https://www.inovixsoft.com/products/nebula">Nebula™</a> ·
+  <a href="https://www.inovixsoft.com/tools">Planning Tools</a> ·
+  <a href="mailto:contact@inovixsoft.com">contact@inovixsoft.com</a>
+</p>
 
-© 2026 Inovix Software Labs
+<p>© 2026 Inovix Software Labs</p>
 
 </div>
