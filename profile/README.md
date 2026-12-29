@@ -127,7 +127,10 @@ Explore architecture starting points, guides, and technical perspectives on our 
 ## Public Repositories
 
 <!-- REPOS:START -->
-<!-- This section is updated automatically by GitHub Actions -->
+| Repository | Description | Language | Stars |
+| :--- | :--- | :--- | :---: |
+| [vajra](https://github.com/inovixsoftwarelabs/vajra) | ⚡ VAJRA by Inovix Software Labs: a self-hosted AI harness with built-in API routing, multi-key failover, and full PC control. | JavaScript | 6 |
+| [AGENTS.md](https://github.com/inovixsoftwarelabs/AGENTS.md) | agents.md : must always be present in the root of your respective project directory | - | 0 |
 <!-- REPOS:END -->
 
 ---
