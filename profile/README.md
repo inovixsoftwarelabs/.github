@@ -43,7 +43,7 @@ Inovix Software Labs is a technology company focused on building intelligent, se
 
 <div align="center">
   <a href="https://github.com/inovixsoftwarelabs/vajra/releases">
-    <img src="./assets/products/vajra-assets/vajra-banner.png" alt="VAJRA by Inovix Software Labs: Self-hosted AI agent harness and OpenAI / Anthropic compatible gateway" width="100%" />
+    <img src="./assets/products/vajra-assets/hero.png" alt="VAJRA by Inovix Software Labs: Self-hosted AI agent harness and OpenAI / Anthropic compatible gateway" width="100%" />
   </a>
 </div>
 
@@ -80,7 +80,7 @@ Inovix Software Labs is a technology company focused on building intelligent, se
 
 <div align="center">
   <a href="https://www.inovixsoft.com/#/nebula">
-    <img src="./assets/nebula-platform.png" alt="Nebula Unified Physical Security and Identity Intelligence Platform" width="100%" />
+    <img src="./assets/nebula-platform-graph.png" alt="Nebula Unified Physical Security and Identity Intelligence Platform" width="100%" />
   </a>
 </div>
 
