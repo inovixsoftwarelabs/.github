@@ -42,14 +42,14 @@ Inovix Software Labs is a technology company focused on building intelligent, se
 ## Featured Open Source: VAJRA
 
 <div align="center">
-  <a href="https://github.com/inovixsoftwarelabs/vajra">
+  <a href="https://github.com/inovixsoftwarelabs/vajra/releases">
     <img src="./assets/products/vajra-assets/vajra-banner.png" alt="VAJRA by Inovix Software Labs: Self-hosted AI agent harness and OpenAI / Anthropic compatible gateway" width="100%" />
   </a>
 </div>
 
 <br />
 
-**[VAJRA](https://github.com/inovixsoftwarelabs/vajra)** is our self-hosted AI agent harness with built-in API routing, multi-key failover, and full PC control.
+**[VAJRA](https://github.com/inovixsoftwarelabs/vajra/releases)** is our self-hosted AI agent harness with built-in API routing, multi-key failover, and full PC control.
 
 <table>
   <tr>
@@ -65,7 +65,7 @@ Inovix Software Labs is a technology company focused on building intelligent, se
         <li><strong>MCP &amp; Voice:</strong> Context-aware audio and protocol integration</li>
         <li><strong>Persistent Memory:</strong> Long-term state preservation</li>
       </ul>
-      <p><a href="https://github.com/inovixsoftwarelabs/vajra">Explore VAJRA on GitHub</a></p>
+      <p><a href="https://github.com/inovixsoftwarelabs/vajra/releases">Explore VAJRA on GitHub</a></p>
     </td>
   </tr>
 </table>
@@ -252,7 +252,7 @@ Nebula™ integrates with existing operating environments (subject to system ver
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars |
 | :--- | :--- | :--- | :---: |
-| [vajra](https://github.com/inovixsoftwarelabs/vajra) | ⚡ VAJRA by Inovix Software Labs: a self-hosted AI harness with built-in API routing, multi-key failover, and full PC control. | JavaScript | 6 |
+| [vajra](https://github.com/inovixsoftwarelabs/vajra/releases) | ⚡ VAJRA by Inovix Software Labs: a self-hosted AI harness with built-in API routing, multi-key failover, and full PC control. | JavaScript | 6 |
 | [AGENTS.md](https://github.com/inovixsoftwarelabs/AGENTS.md) | agents.md : must always be present in the root of your respective project directory | - | 0 |
 <!-- REPOS:END -->
 
