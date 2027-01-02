@@ -252,7 +252,8 @@ Nebula™ integrates with existing operating environments (subject to system ver
 <!-- REPOS:START -->
 | Repository | Description | Language | Stars |
 | :--- | :--- | :--- | :---: |
-| [AGENTS.md](https://github.com/inovixsoftwarelabs/AGENTS.md) | agents.md : must always be present in the root of your respective project directory | - | 0 |
+| [upgrade-all-windows-apps](https://github.com/inovixsoftwarelabs/upgrade-all-windows-apps) | This repository documents a single, copy-paste command that eliminates every one of these, enabling a true **fire-and-forget** bulk upgrade. | - | 0 |
+| [Gmail-Creation-Automation-Python](https://github.com/inovixsoftwarelabs/Gmail-Creation-Automation-Python) | This script allows you to automate the creation of Gmail accounts using the Selenium automation framework with the Chrome WebDriver. It navigates through the Gmail sign-up process by filling in the required details, such as name, username, password, and more. | - | 0 |
 <!-- REPOS:END -->
 
 ---
